@@ -1,7 +1,7 @@
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 from djangoldp.models import Model
-from djangoldp.permissions import AuthenticatedOnly, ReadOnly
+from djangoldp.permissions import AnonymousReadOnly, ReadAndCreate
 
 
 class baseModel(Model):
@@ -23,7 +23,7 @@ class baseModel(Model):
         ]
         nested_fields = []
         rdf_type = "sib:BasicObject"
-        permission_classes = [AuthenticatedOnly & ReadOnly]
+        permission_classes = [AnonymousReadOnly, ReadAndCreate]
 
 
 class baseNamedModel(baseModel):
