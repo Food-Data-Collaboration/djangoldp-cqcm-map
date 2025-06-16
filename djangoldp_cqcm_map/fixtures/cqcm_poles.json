@@ -224,7 +224,7 @@
     "fields": {
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
-      "url": "http://info@example.com",
+      "url": "mailto:info@example.com",
       "kind": "mail"
     }
   },

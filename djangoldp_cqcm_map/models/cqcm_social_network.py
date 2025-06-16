@@ -1,5 +1,6 @@
 from django.db import models
 from django.utils.translation import gettext_lazy as _
+from djangoldp.permissions import ReadAndCreate
 
 from djangoldp_cqcm_map.models.__base import baseModel
 
@@ -19,7 +20,7 @@ class SocialNetwork(baseModel):
     kind = models.CharField(max_length=20, choices=VALID_KINDS, blank=True, null=True, default="link")
 
     def __str__(self):
-        return self.url
+        return self.url or self.urlid
 
     class Meta(baseModel.Meta):
         verbose_name = _("Social Network")
@@ -30,3 +31,4 @@ class SocialNetwork(baseModel):
             "kind",
         ]
         rdf_type = "cqcm:SocialNetwork"
+        permission_classes = [ReadAndCreate]
