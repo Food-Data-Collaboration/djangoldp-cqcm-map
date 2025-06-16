@@ -17,6 +17,7 @@ class Pole(baseNamedModel):
     )
     services = models.ManyToManyField(Service, blank=True)
     social_networks = models.ManyToManyField(SocialNetwork, blank=True)
+    published = models.BooleanField(default=False)
 
     class Meta(baseNamedModel.Meta):
         verbose_name = _("Pole")

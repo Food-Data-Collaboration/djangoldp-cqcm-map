@@ -274,6 +274,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Coopérative CSUR (Marché Écolocal et Hub Vaudreuil-Soulanges)",
+      "published": true,
       "location": 1,
       "structure_kind": 1,
       "services": [
@@ -299,6 +300,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:12:44.943Z",
       "name": "Nord Bio",
+      "published": true,
       "location": 2,
       "structure_kind": null,
       "services": [
@@ -325,6 +327,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:13:03.194Z",
       "name": "Pôle agroalimentaire de Lotbinière",
+      "published": true,
       "location": 3,
       "structure_kind": null,
       "services": [
@@ -352,6 +355,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:11:17.186Z",
       "name": "L'Aube pôle nourricier",
+      "published": true,
       "location": 4,
       "structure_kind": null,
       "services": [
@@ -374,6 +378,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:11:44.184Z",
       "name": "Le Réseau Cocagne",
+      "published": true,
       "location": 5,
       "structure_kind": null,
       "services": [
@@ -397,6 +402,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:12:23.778Z",
       "name": "Mon Marché",
+      "published": true,
       "location": 6,
       "structure_kind": null,
       "services": [
@@ -421,6 +427,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:10:26.853Z",
       "name": "Baie des saveurs",
+      "published": true,
       "location": 7,
       "structure_kind": null,
       "services": [
@@ -444,6 +451,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:10:54.344Z",
       "name": "Centrale agricole",
+      "published": true,
       "location": 8,
       "structure_kind": null,
       "services": [
@@ -468,6 +476,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:11:31.309Z",
       "name": "La Coopérative Radish",
+      "published": true,
       "location": 9,
       "structure_kind": null,
       "services": [
@@ -491,6 +500,7 @@
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:12:11.796Z",
       "name": "Marché de solidarité régionale de l'Outaouais",
+      "published": true,
       "location": 10,
       "structure_kind": null,
       "services": [
