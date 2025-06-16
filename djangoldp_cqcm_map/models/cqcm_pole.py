@@ -21,6 +21,7 @@ class Pole(baseNamedModel):
     class Meta(baseNamedModel.Meta):
         verbose_name = _("Pole")
         verbose_name_plural = _("Poles")
+        depth = 1
 
         serializer_fields = baseNamedModel.Meta.serializer_fields + [
             "location",
