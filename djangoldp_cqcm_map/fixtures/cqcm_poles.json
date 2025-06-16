@@ -3,7 +3,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 1,
     "fields": {
-      "urlid": "http://localhost:8000/locations/1/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "633 Rue Principale, Sainte-Marthe, QC J0P 1W0",
@@ -15,7 +14,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 2,
     "fields": {
-      "urlid": "http://localhost:8000/locations/2/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "428 Rue Collard, Alma, QC G8B 1N2",
@@ -27,7 +25,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 3,
     "fields": {
-      "urlid": "http://localhost:8000/locations/3/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "7452 Rte Marie-Victorin, Lotbinière, QC G0S 1S0",
@@ -39,7 +36,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 4,
     "fields": {
-      "urlid": "http://localhost:8000/locations/4/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "39 Phillips Ave, Senneville, QC H9X 3X8",
@@ -51,7 +47,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 5,
     "fields": {
-      "urlid": "http://localhost:8000/locations/5/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "33 Chem. de Dunham, Frelighsburg, QC J0J 1C0",
@@ -63,7 +58,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 6,
     "fields": {
-      "urlid": "http://localhost:8000/locations/6/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "460 Bd Jutras E, Victoriaville, QC G6P 7H4",
@@ -75,7 +69,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 7,
     "fields": {
-      "urlid": "http://localhost:8000/locations/7/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "NA",
@@ -87,7 +80,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 8,
     "fields": {
-      "urlid": "http://localhost:8000/locations/8/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "1401 Rue Legendre O, Montréal, QC H4N 2R9",
@@ -99,7 +91,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 9,
     "fields": {
-      "urlid": "http://localhost:8000/locations/9/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "808 Rue Jean-Talon O, Montréal, QC H3N 1S4",
@@ -111,7 +102,6 @@
     "model": "djangoldp_cqcm_map.location",
     "pk": 10,
     "fields": {
-      "urlid": "http://localhost:8000/locations/10/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "address": "71 Eddy St, Gatineau, QC J8X 2W1",
@@ -123,7 +113,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 1,
     "fields": {
-      "urlid": "http://localhost:8000/services/1/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Boutique en ligne"
@@ -133,7 +122,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 2,
     "fields": {
-      "urlid": "http://localhost:8000/services/2/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Boutique physique"
@@ -143,7 +131,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 3,
     "fields": {
-      "urlid": "http://localhost:8000/services/3/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Consolidation de l'offre des producteurs"
@@ -153,7 +140,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 4,
     "fields": {
-      "urlid": "http://localhost:8000/services/4/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Livraison à domicile"
@@ -163,7 +149,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 5,
     "fields": {
-      "urlid": "http://localhost:8000/services/5/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Livraison dans des points de chute"
@@ -173,7 +158,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 6,
     "fields": {
-      "urlid": "http://localhost:8000/services/6/",
       "creation_date": "2025-06-16T11:10:24.540Z",
       "update_date": "2025-06-16T11:10:24.605Z",
       "name": "Planification collective de la production"
@@ -183,7 +167,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 7,
     "fields": {
-      "urlid": "http://localhost:8000/services/7/",
       "creation_date": "2025-06-16T11:10:38.521Z",
       "update_date": "2025-06-16T11:10:38.585Z",
       "name": "Cueillette chez le fournisseur"
@@ -193,7 +176,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 8,
     "fields": {
-      "urlid": "http://localhost:8000/services/8/",
       "creation_date": "2025-06-16T11:10:44.539Z",
       "update_date": "2025-06-16T11:10:44.603Z",
       "name": "Espaces en location pour membres"
@@ -203,7 +185,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 9,
     "fields": {
-      "urlid": "http://localhost:8000/services/9/",
       "creation_date": "2025-06-16T11:10:52.530Z",
       "update_date": "2025-06-16T11:10:52.594Z",
       "name": "Réseautage et formation"
@@ -213,7 +194,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 10,
     "fields": {
-      "urlid": "http://localhost:8000/services/10/",
       "creation_date": "2025-06-16T11:11:16.106Z",
       "update_date": "2025-06-16T11:11:16.168Z",
       "name": "Livraison en milieu institutionnel et B2B"
@@ -223,7 +203,6 @@
     "model": "djangoldp_cqcm_map.service",
     "pk": 11,
     "fields": {
-      "urlid": "http://localhost:8000/services/11/",
       "creation_date": "2025-06-16T11:12:00.034Z",
       "update_date": "2025-06-16T11:12:00.093Z",
       "name": "Abonnement à un système de panier"
@@ -233,7 +212,6 @@
     "model": "djangoldp_cqcm_map.socialnetwork",
     "pk": 1,
     "fields": {
-      "urlid": "http://localhost:8000/socialnetworks/1/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "url": "https://www.example.com",
@@ -244,7 +222,6 @@
     "model": "djangoldp_cqcm_map.socialnetwork",
     "pk": 2,
     "fields": {
-      "urlid": "http://localhost:8000/socialnetworks/2/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "url": "http://info@example.com",
@@ -255,7 +232,6 @@
     "model": "djangoldp_cqcm_map.socialnetwork",
     "pk": 3,
     "fields": {
-      "urlid": "http://localhost:8000/socialnetworks/3/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "url": "https://www.facebook.com/example",
@@ -266,7 +242,6 @@
     "model": "djangoldp_cqcm_map.socialnetwork",
     "pk": 4,
     "fields": {
-      "urlid": "http://localhost:8000/socialnetworks/4/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "url": "https://www.instagram.com/example",
@@ -277,7 +252,6 @@
     "model": "djangoldp_cqcm_map.socialnetwork",
     "pk": 5,
     "fields": {
-      "urlid": "http://localhost:8000/socialnetworks/5/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "url": "https://www.linkedin.com/company/example",
@@ -288,7 +262,6 @@
     "model": "djangoldp_cqcm_map.structurekind",
     "pk": 1,
     "fields": {
-      "urlid": "http://localhost:8000/structurekinds/1/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Coopérative"
@@ -298,7 +271,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 1,
     "fields": {
-      "urlid": "http://localhost:8000/poles/1/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T10:46:24.294Z",
       "name": "Coopérative CSUR (Marché Écolocal et Hub Vaudreuil-Soulanges)",
@@ -324,7 +296,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 2,
     "fields": {
-      "urlid": "http://localhost:8000/poles/2/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:12:44.943Z",
       "name": "Nord Bio",
@@ -351,7 +322,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 3,
     "fields": {
-      "urlid": "http://localhost:8000/poles/3/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:13:03.194Z",
       "name": "Pôle agroalimentaire de Lotbinière",
@@ -379,7 +349,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 4,
     "fields": {
-      "urlid": "http://localhost:8000/poles/4/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:11:17.186Z",
       "name": "L'Aube pôle nourricier",
@@ -402,7 +371,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 5,
     "fields": {
-      "urlid": "http://localhost:8000/poles/5/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:11:44.184Z",
       "name": "Le Réseau Cocagne",
@@ -426,7 +394,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 6,
     "fields": {
-      "urlid": "http://localhost:8000/poles/6/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:12:23.778Z",
       "name": "Mon Marché",
@@ -451,7 +418,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 7,
     "fields": {
-      "urlid": "http://localhost:8000/poles/7/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:10:26.853Z",
       "name": "Baie des saveurs",
@@ -475,7 +441,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 8,
     "fields": {
-      "urlid": "http://localhost:8000/poles/8/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:10:54.344Z",
       "name": "Centrale agricole",
@@ -500,7 +465,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 9,
     "fields": {
-      "urlid": "http://localhost:8000/poles/9/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:11:31.309Z",
       "name": "La Coopérative Radish",
@@ -524,7 +488,6 @@
     "model": "djangoldp_cqcm_map.pole",
     "pk": 10,
     "fields": {
-      "urlid": "http://localhost:8000/poles/10/",
       "creation_date": "2025-06-16T10:46:24.234Z",
       "update_date": "2025-06-16T11:12:11.796Z",
       "name": "Marché de solidarité régionale de l'Outaouais",
