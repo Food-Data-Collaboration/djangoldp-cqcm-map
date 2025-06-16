@@ -1,0 +1,11 @@
+---
+image: python:3.11
+
+include:
+  project: infra/gitlab
+  ref: master
+  file: /templates/python.ci.yml
+
+publish:
+  cache: []
+  extends: .publish_pypi
